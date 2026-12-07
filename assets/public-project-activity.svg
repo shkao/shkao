@@ -7,9 +7,9 @@
 text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
 </style>
 <rect class="background" x="0.5" y="0.5" width="959" height="399" rx="10"/>
-<text class="secondary" x="28" y="28" font-size="12">Latest 12 calendar months · updated 2026-11-30 UTC</text>
+<text class="secondary" x="28" y="28" font-size="12">Latest 12 calendar months · updated 2026-12-07 UTC</text>
 <rect x="28" y="50" width="10" height="10" rx="2" fill="#599981"/>
-<text class="secondary" x="44" y="59" font-size="12">Commits 214</text>
+<text class="secondary" x="44" y="59" font-size="12">Commits 215</text>
 <rect x="169" y="50" width="10" height="10" rx="2" fill="#9981E1"/>
 <text class="secondary" x="185" y="59" font-size="12">Pull requests 1</text>
 <rect x="322" y="50" width="10" height="10" rx="2" fill="#4A70C7"/>
@@ -26,31 +26,31 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
 <text class="axis" x="48" y="151.0" text-anchor="end" font-size="10">51</text>
 <line class="grid" x1="58" y1="86.0" x2="912" y2="86.0"/>
 <text class="axis" x="48" y="90.0" text-anchor="end" font-size="10">68</text>
-<text class="axis" x="93.6" y="351" text-anchor="middle" font-size="10">Dec &#x27;25</text>
-<rect x="144.8" y="269.0" width="40.0" height="61.0" fill="#599981"><title>2026-01 · Commits: 17</title></rect>
-<text class="axis" x="164.8" y="351" text-anchor="middle" font-size="10">Jan &#x27;26</text>
-<rect x="215.9" y="279.8" width="40.0" height="50.2" fill="#599981"><title>2026-02 · Commits: 14</title></rect>
-<rect x="215.9" y="276.2" width="40.0" height="3.6" fill="#B78199"><title>2026-02 · Releases: 1</title></rect>
-<text class="axis" x="235.9" y="351" text-anchor="middle" font-size="10">Feb</text>
-<rect x="287.1" y="319.2" width="40.0" height="10.8" fill="#599981"><title>2026-03 · Commits: 3</title></rect>
-<text class="axis" x="307.1" y="351" text-anchor="middle" font-size="10">Mar</text>
-<rect x="358.2" y="304.9" width="40.0" height="25.1" fill="#599981"><title>2026-04 · Commits: 7</title></rect>
-<text class="axis" x="378.2" y="351" text-anchor="middle" font-size="10">Apr</text>
-<text class="axis" x="449.4" y="351" text-anchor="middle" font-size="10">May</text>
-<text class="axis" x="520.6" y="351" text-anchor="middle" font-size="10">Jun</text>
-<rect x="571.8" y="132.6" width="40.0" height="197.4" fill="#599981"><title>2026-07 · Commits: 55</title></rect>
-<rect x="571.8" y="125.5" width="40.0" height="7.2" fill="#B78199"><title>2026-07 · Releases: 2</title></rect>
-<text class="axis" x="591.8" y="351" text-anchor="middle" font-size="10">Jul</text>
-<rect x="642.9" y="240.3" width="40.0" height="89.7" fill="#599981"><title>2026-08 · Commits: 25</title></rect>
-<rect x="642.9" y="236.7" width="40.0" height="3.6" fill="#9981E1"><title>2026-08 · Pull requests: 1</title></rect>
-<text class="axis" x="662.9" y="351" text-anchor="middle" font-size="10">Aug</text>
-<rect x="714.1" y="308.5" width="40.0" height="21.5" fill="#599981"><title>2026-09 · Commits: 6</title></rect>
-<text class="axis" x="734.1" y="351" text-anchor="middle" font-size="10">Sep</text>
-<rect x="785.3" y="243.9" width="40.0" height="86.1" fill="#599981"><title>2026-10 · Commits: 24</title></rect>
-<rect x="785.3" y="240.3" width="40.0" height="3.6" fill="#B78199"><title>2026-10 · Releases: 1</title></rect>
-<text class="axis" x="805.3" y="351" text-anchor="middle" font-size="10">Oct</text>
-<rect x="856.4" y="103.9" width="40.0" height="226.1" fill="#599981"><title>2026-11 · Commits: 63</title></rect>
-<rect x="856.4" y="96.8" width="40.0" height="7.2" fill="#B78199"><title>2026-11 · Releases: 2</title></rect>
-<text class="axis" x="876.4" y="351" text-anchor="middle" font-size="10">Nov</text>
+<rect x="73.6" y="269.0" width="40.0" height="61.0" fill="#599981"><title>2026-01 · Commits: 17</title></rect>
+<text class="axis" x="93.6" y="351" text-anchor="middle" font-size="10">Jan &#x27;26</text>
+<rect x="144.8" y="279.8" width="40.0" height="50.2" fill="#599981"><title>2026-02 · Commits: 14</title></rect>
+<rect x="144.8" y="276.2" width="40.0" height="3.6" fill="#B78199"><title>2026-02 · Releases: 1</title></rect>
+<text class="axis" x="164.8" y="351" text-anchor="middle" font-size="10">Feb</text>
+<rect x="215.9" y="319.2" width="40.0" height="10.8" fill="#599981"><title>2026-03 · Commits: 3</title></rect>
+<text class="axis" x="235.9" y="351" text-anchor="middle" font-size="10">Mar</text>
+<rect x="287.1" y="304.9" width="40.0" height="25.1" fill="#599981"><title>2026-04 · Commits: 7</title></rect>
+<text class="axis" x="307.1" y="351" text-anchor="middle" font-size="10">Apr</text>
+<text class="axis" x="378.2" y="351" text-anchor="middle" font-size="10">May</text>
+<text class="axis" x="449.4" y="351" text-anchor="middle" font-size="10">Jun</text>
+<rect x="500.6" y="132.6" width="40.0" height="197.4" fill="#599981"><title>2026-07 · Commits: 55</title></rect>
+<rect x="500.6" y="125.5" width="40.0" height="7.2" fill="#B78199"><title>2026-07 · Releases: 2</title></rect>
+<text class="axis" x="520.6" y="351" text-anchor="middle" font-size="10">Jul</text>
+<rect x="571.8" y="240.3" width="40.0" height="89.7" fill="#599981"><title>2026-08 · Commits: 25</title></rect>
+<rect x="571.8" y="236.7" width="40.0" height="3.6" fill="#9981E1"><title>2026-08 · Pull requests: 1</title></rect>
+<text class="axis" x="591.8" y="351" text-anchor="middle" font-size="10">Aug</text>
+<rect x="642.9" y="308.5" width="40.0" height="21.5" fill="#599981"><title>2026-09 · Commits: 6</title></rect>
+<text class="axis" x="662.9" y="351" text-anchor="middle" font-size="10">Sep</text>
+<rect x="714.1" y="243.9" width="40.0" height="86.1" fill="#599981"><title>2026-10 · Commits: 24</title></rect>
+<rect x="714.1" y="240.3" width="40.0" height="3.6" fill="#B78199"><title>2026-10 · Releases: 1</title></rect>
+<text class="axis" x="734.1" y="351" text-anchor="middle" font-size="10">Oct</text>
+<rect x="785.3" y="100.4" width="40.0" height="229.6" fill="#599981"><title>2026-11 · Commits: 64</title></rect>
+<rect x="785.3" y="93.2" width="40.0" height="7.2" fill="#B78199"><title>2026-11 · Releases: 2</title></rect>
+<text class="axis" x="805.3" y="351" text-anchor="middle" font-size="10">Nov</text>
+<text class="axis" x="876.4" y="351" text-anchor="middle" font-size="10">Dec</text>
 <text class="secondary" x="480" y="380" text-anchor="middle" font-size="11">shkao · ration · nami · homebrew-tap</text>
 </svg>
